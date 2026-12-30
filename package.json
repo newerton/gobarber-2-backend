@@ -28,7 +28,7 @@
     "mime": "^4.1.2",
     "mongodb": "^8.0.0",
     "multer": "^2.5.0",
-    "nodemailer": "^11.2.0",
+    "nodemailer": "^11.4.1",
     "pg": "^8.23.1",
     "rate-limiter-flexible": "^11.9.0",
     "redis": "^6.4.0",
